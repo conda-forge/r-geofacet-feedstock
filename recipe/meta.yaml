@@ -1,4 +1,4 @@
-{% set version = "0.2.4" %}
+{% set version = "0.2.5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/geofacet_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/geofacet/geofacet_{{ version }}.tar.gz
-  sha256: 0ec05990ad2a35963008e37f6b32eebed200748ac0c1986afa5f786ba75ff1eb
+  sha256: 06b59f2b94a9d6bed29b251dd847ea4a395f8530c87a35e088da700573e2ec0e
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
