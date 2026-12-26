@@ -3,7 +3,7 @@
 
 package:
   name: r-geofacet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 06b59f2b94a9d6bed29b251dd847ea4a395f8530c87a35e088da700573e2ec0e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
